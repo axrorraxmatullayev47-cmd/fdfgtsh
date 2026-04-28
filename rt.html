@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Axror</title>
+</head>
+<body>
+
+
+<h1 onclick="task1()">Juft yoki Toq</h1>
+<h1 onclick="task2()">Kattasini topish</h1>
+<h1 onclick="task3()">Imtihon bahosi</h1>
+<h1 onclick="task4()">1-15 kvadrat</h1>
+<h1 onclick="task5()">10 dan 1 gacha</h1>
+<h1 onclick="task6()">5 ga karrali</h1>
+<h1 onclick="task7()">Toq sonlar (n gacha)</h1>
+<h1 onclick="task8()">Oy nomi</h1>
+
+<script>
+
+
+function task1() {
+    let son = prompt("Son kiriting:");
+    if (son % 2 == 0) {
+        alert("Juft son");
+    } else {
+        alert("Toq son");
+    }
+}
+
+
+function task2() {
+    let a = prompt("1-son:");
+    let b = prompt("2-son:");
+    alert("Kattasi: " + (a > b ? a : b));
+}
+
+function task3() {
+    let ball = prompt("Ball kiriting:");
+
+    
+    if (ball > 90) alert("A'lo");
+    else if (ball > 70) alert("Yaxshi");
+    else if (ball > 50) alert("Qoniqarli");
+    else alert("Yiqildi");
+}
+
+function task4(){
+    let result="";
+    for(let i=1; i<=15; i++){
+        result+=i*i+""
+    }
+}
+
+
+
+
+function task5() {
+    let result = "";
+    for (let i = 10; i >= 1; i--) {
+        result += i + " ";
+    }
+    alert(result);
+}
+
+
+function task6() {
+    let result = "";
+    for (let i = 1; i <= 100; i++) {
+        if (i % 5 == 0) result += i + " ";
+    }
+    alert(result);
+}
+
+
+function task7() {
+    let n = prompt("n sonini kiriting:");
+    let result = "";
+    for (let i = 1; i <= n; i++) {
+        if (i % 2 != 0) result += i + " ";
+    }
+    alert(result);
+}
+
+function task8(){
+let oy=promt("1-12 oygacha sonlarni kiriting");
+switch(oy){
+    case 1: alert("Yanvar"); break;
+    case 1: alert("Fevral"); break;
+    case 1: alert("Mart"); break;
+    case 1: alert("Aprel"); break;
+    case 1: alert("May"); break;
+    case 1: alert("iyun"); break;
+    case 1: alert("iyul"); break;
+    case 1: alert("avgust"); break;
+    case 1: alert("sentyabr"); break;
+    case 1: alert("oktyabr"); break;
+    case 1: alert("noyabr"); break;
+    case 1: alert("dekabr"); break;
+    default: alert("Notogri kiritildi");break;
+
+}
+}
+
+
+</script>
+
+</body>
+</html>
